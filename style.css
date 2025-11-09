@@ -1,0 +1,139 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+  transition: all 0.3s ease;
+}
+
+body {
+  background-color: #f7e8ff;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculadora {
+  position: relative;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  background-color: #fff;
+}
+
+#display {
+  color: #333;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  font-size: 2em;
+  font-weight: bold;
+  padding: 10px;
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 10px;
+  background-color: #f9f9f9;
+}
+
+button {
+  height: 60px;
+  width: 60px;
+  border: none;
+  border-radius: 20%;
+  margin: 5px;
+  font-size: 1.5em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#clear {
+  background-color: #ffb3c6;
+  color: white;
+}
+
+.btn-number {
+  background-color: #e9e9ff;
+  color: #333;
+}
+
+.btn-operator {
+  background-color: #ffe6a7;
+  color: #fff;
+}
+
+.btn-equal {
+  background-color: #c8b4ff;
+  color: white;
+  height: 100%;
+}
+
+.calculadora.dark {
+  background-color: #dcd4ff;
+  color: #c7c7c7;
+}
+
+.calculadora.dark #display {
+  color: #ffffff;
+  background-color: #b9a8f7;
+}
+
+.calculadora.dark #clear {
+  background-color: #ffccd4;
+}
+
+.calculadora.dark .btn-number {
+  background-color: #ece9ff;
+  color: #ffffff;
+}
+
+.calculadora.dark .btn-operator {
+  background-color: #ffe6b0;
+}
+
+.calculadora.dark .btn-equal {
+  background-color: #cfc3ff;
+}
+
+.theme-toggler {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 1;
+  font-size: 1.5em;
+}
+
+.theme-toggler::before {
+  content: "";
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background-color: #e8ddff;
+  z-index: -1;
+}
+
+.theme-toggler.active {
+  color: #333;
+}
+
+.theme-toggler.active::before {
+  background-color: #fff;
+}
+/*# sourceMappingURL=style.css.map */
